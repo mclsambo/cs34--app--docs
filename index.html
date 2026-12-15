@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OKY PH Documentation</title>
+    <title>Oky Philippines Help &amp; User Guide</title>
     <style>
         :root {
             --bg: #f8f9fa;
             --text: #212529;
+            --muted: #57606a;
             --card-bg: #ffffff;
             --border: #e9ecef;
             --accent: #d603d6;
@@ -30,11 +31,11 @@
             padding-bottom: 1.5rem;
         }
         h1 { font-size: 2.25rem; margin: 0 0 0.5rem 0; color: #1a1a1a; }
-        .subtitle { color: #6a737d; font-size: 1.1rem; margin: 0; }
-        
+        .subtitle { color: var(--muted); font-size: 1.1rem; margin: 0; }
+
         section { margin-bottom: 2.5rem; }
         h2 { font-size: 1.5rem; color: #24292e; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
-        
+
         .grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -46,7 +47,7 @@
             border: 1px solid var(--border);
             border-radius: 6px;
             padding: 1.5rem;
-            transition: transform 0.2s, box-shadow 0.2s;
+            transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
             text-decoration: none;
             color: inherit;
             display: flex;
@@ -57,69 +58,138 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.05);
             border-color: var(--accent);
         }
-        .card h3 { margin: 0 0 0.5rem 0; color: var(--accent); font-size: 1.2rem; }
-        .card p { margin: 0; color: #c544b1; font-size: 0.95rem; }
-        
-        footer { margin-top: 4rem; text-align: center; color: #6a737d; font-size: 0.85rem; }
+        .card h3 { margin: 0 0 0.5rem 0; color: var(--accent); font-size: 1.15rem; }
+        .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+        .notice {
+            background: var(--card-bg);
+            border-left: 4px solid var(--accent);
+            border-radius: 4px;
+            padding: 1rem 1.25rem;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+        footer a { color: var(--accent); text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
 
 <div class="container">
     <header>
-        <h1>OKY PH Documentation</h1>
-        <p class="subtitle">Technical Documentation & Guides Repository</p>
+        <h1>Oky Philippines Help</h1>
+        <p class="subtitle">Simple guides to help you track your period, stay private, and get the most out of Oky.</p>
     </header>
 
     <main>
         <section>
-            <h2>Getting Started</h2>
+            <h2>Getting started with Oky</h2>
             <div class="grid">
-                <a href="docs/temp.html" class="card">
-                    <h3>Installation Guide</h3>
-                    <p>Step-by-step instructions to set up the environment and local dependencies.</p>
+                <a href="docs/tasks/install-and-set-up-oky.html" class="card">
+                    <h3>Install and set up Oky</h3>
+                    <p>Download the app on Android or iOS and create your personal profile.</p>
                 </a>
-                <a href="docs/configuration.html" class="card">
-                    <h3>Configuration</h3>
-                    <p>How to customize settings, manage environment variables, and config profiles.</p>
+                <a href="docs/concepts/about-oky-philippines.html" class="card">
+                    <h3>About Oky Philippines</h3>
+                    <p>Learn what Oky is, who it is for, and the local partners behind the app.</p>
                 </a>
-            </div>
-        </section>
-
-                <section>
-            <h2>Tracking health records</h2>
-            <div class="grid">
-                <a href="docs/installation.html" class="card">
-                    <h3>Installation Guide</h3>
-                    <p>Step-by-step instructions to set up the environment and local dependencies.</p>
-                </a>
-                <a href="docs/configuration.html" class="card">
-                    <h3>Configuration</h3>
-                    <p>How to customize settings, manage environment variables, and config profiles.</p>
+                <a href="docs/reference/compatible-phones-and-offline-features.html" class="card">
+                    <h3>Compatible phones and offline features</h3>
+                    <p>Check if your phone can run Oky and see which tools work without mobile data.</p>
                 </a>
             </div>
         </section>
 
         <section>
-            <h2>Changing settings</h2>
+            <h2>Tracking your cycle and health</h2>
             <div class="grid">
-                <a href="docs/authentication.html" class="card">
-                    <h3>Authentication</h3>
-                    <p>Overview of OAuth2 protocols, token generation, and security structures.</p>
+                <a href="docs/tasks/log-period-and-symptoms.html" class="card">
+                    <h3>Log your period and symptoms</h3>
+                    <p>Record period dates, flow levels, daily moods, and set up period reminders.</p>
                 </a>
-                <a href="docs/endpoints.html" class="card">
-                    <h3>Endpoint Directory</h3>
-                    <p>Detailed specifications for REST endpoints, payloads, and response targets.</p>
+                <a href="docs/concepts/how-period-predictions-work.html" class="card">
+                    <h3>How period predictions work</h3>
+                    <p>See how Oky estimates your next cycle and how to pause predictions anytime.</p>
                 </a>
-                <a href="docs/errors.html" class="card">
-                    <h3>Error Handling</h3>
-                    <p>Dictionary of standard HTTP status responses and error codes.</p>
+                <a href="docs/reference/icon-and-symbol-glossary.html" class="card">
+                    <h3>Icon, color, and symbol guide</h3>
+                    <p>Find out what each calendar droplet, mood face, and symptom icon means.</p>
                 </a>
             </div>
         </section>
+
+        <section>
+            <h2>Learning and exploring</h2>
+            <div class="grid">
+                <a href="docs/tasks/use-encyclopedia-and-quizzes.html" class="card">
+                    <h3>Use the Encyclopedia and Quizzes</h3>
+                    <p>Read verified period guides, bookmark favorites, and bust common myths.</p>
+                </a>
+                <a href="docs/reference/languages-and-local-content.html" class="card">
+                    <h3>Languages and Filipino content</h3>
+                    <p>Explore Filipino, indigenous, and BARMM-inclusive menstrual health guides.</p>
+                </a>
+                <a href="docs/reference/whats-inside-oky.html" class="card">
+                    <h3>What's inside Oky (quick tour)</h3>
+                    <p>Take a quick look at what each screen and tool inside Oky does.</p>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Privacy, settings, and making Oky yours</h2>
+            <div class="grid">
+                <a href="docs/tasks/set-up-pin-and-shared-profiles.html" class="card">
+                    <h3>Set up a PIN and shared profiles</h3>
+                    <p>Lock your calendar and switch safely between accounts on a shared phone.</p>
+                </a>
+                <a href="docs/concepts/how-oky-protects-your-privacy.html" class="card">
+                    <h3>How Oky protects your privacy</h3>
+                    <p>Learn how your personal logs stay private and under your control.</p>
+                </a>
+                <a href="docs/tasks/customize-avatar-and-theme.html" class="card">
+                    <h3>Customize your avatar and theme</h3>
+                    <p>Switch your Oky Friend, change backgrounds, and unlock custom avatars.</p>
+                </a>
+                <a href="docs/reference/all-settings-and-unlockables.html" class="card">
+                    <h3>All settings and unlockables</h3>
+                    <p>Check every privacy, reminder, and customization option in one place.</p>
+                </a>
+                <a href="docs/reference/what-data-oky-uses.html" class="card">
+                    <h3>What data Oky uses and why</h3>
+                    <p>Helpful for girls and parents: see what Oky stores and which permissions are optional.</p>
+                </a>
+                <a href="docs/tasks/manage-or-delete-your-account.html" class="card">
+                    <h3>Manage or delete your account</h3>
+                    <p>Reset a forgotten PIN or permanently erase your profile and cycle history.</p>
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Accessibility and quick fixes</h2>
+            <div class="grid">
+                <a href="docs/reference/accessibility-features.html" class="card">
+                    <h3>Accessibility features in Oky</h3>
+                    <p>Use Oky with TalkBack, VoiceOver, high-contrast text, and inclusive avatars.</p>
+                </a>
+                <a href="docs/reference/help-center-and-common-fixes.html" class="card">
+                    <h3>Help Center and quick fixes</h3>
+                    <p>Find local Philippine health clinics, official support, and fixes for common issues.</p>
+                </a>
+            </div>
+        </section>
+
+        <div class="notice">
+            <strong>Important:</strong> Oky Philippines offers educational guides and local referrals, not emergency medical care. If you have severe pain, unusually heavy bleeding, or an urgent safety concern, talk to a trusted adult, visit a local health clinic, or call emergency services right away.
+        </div>
     </main>
 
     <footer>
+        <p>Oky Philippines User Guide &bull; Official site: <a href="https://okyapp.info/ph" target="_blank" rel="noopener">okyapp.info/ph</a> &bull; Support: <a href="mailto:oky.ph@plan-international.org">oky.ph@plan-international.org</a></p>
         <p>Built with GitHub Pages &bull; Technical Writing Course</p>
     </footer>
 </div>
