@@ -1,22 +1,25 @@
-# Supported Devices and Offline availability
-Use this reference to check device compatibility, official download channels, and which features work without an internet connection.
----
-<b> Platform Requirements</b>
-| Platform | Compatibility Requirements | Official Download Source |
-| --- | --- | --- | 
-| Android | Compatible with low-end and standard Android smartphones | Google Play Store or direct download from the Oky Philippines website (okyapp.info/ph)
----
-<b> Offline and Online Feature Matrix </b>
+# Compatible phones and offline features
 
-Oky Philippines is built for low-data environments. Once installed, core tracking and saved reading tools work offline.
-| Feature | Works Offline | Requires Internet | Notes |
-| --- | --- | --- | --- |
-|Period and cycle logging | Yes | No | Logs save locally on your device |
-| Daily Cards (flow, moods, symptoms, journal) | Yes | No | Full access without mobile data |
-| Period reminders | Yes | No | Delivered as local device notifications |
-| Preloaded Encyclopedia articles | Yes | No | Bookmarked and preloaded text articles remain readable offline |
-| Initial app download and updates | No | Yes | Requires Wi-Fi or mobile data |
-| Embedded Encyclopedia videos | No | Yes | Streaming requires an active connection |
-| External Help Center Links | No | Yes | Opening external websites requires internet; phone numbers can be dialed directly | 
+Check if your phone can run Oky Philippines, where to download it safely, and which tools work without mobile data.
 
+## Supported phones and where to download
 
+| Phone type | Minimum requirement | Where to download |
+| :--- | :--- | :--- |
+| **Android** | Works on low-end and standard Android phones (Android 7.0 or later) | Google Play Store or direct download from the [official Oky Philippines website](https://okyapp.info/ph) |
+| **iPhone and iPad** | Requires iOS 15.1 or later (iPhone) or iPadOS 15.1 or later (iPad) | Apple App Store |
+
+## What works with and without internet
+
+Oky is built to work reliably even when you have slow or limited mobile data. Once you download the app, you can use its main tracking and reading features completely offline.
+
+| Feature | Works offline? | Needs internet? | Good to know |
+| :--- | :--- | :--- | :--- |
+| **Period and cycle tracking** | ✅ Yes | No | Your logs save privately on your phone. |
+| **Daily Cards** (flow, moods, symptoms, journal) | ✅ Yes | No | Track every day without using mobile data. |
+| **Period reminders** | ✅ Yes | No | Alerts are sent straight from your phone. |
+| **Saved Encyclopedia articles** | ✅ Yes | No | Preloaded and bookmarked articles stay readable offline. |
+| **Quizzes** | ✅ Yes (preloaded) | For new updates | Built-in quizzes work anytime after download. |
+| **Downloading or updating Oky** | ❌ No | Yes | Needs Wi-Fi or mobile data. |
+| **Encyclopedia videos** | ❌ No | Yes | Videos need an internet connection to play. |
+| **External Help Center websites** | ❌ No | Yes | Opening websites needs internet, but you can call hotlines directly. |
