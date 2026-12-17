@@ -13,6 +13,5 @@
 
 | Phone permission | Why Oky asks for it | Do you have to allow it? |
 | :--- | :--- | :--- |
-| **Notifications** | Sends your period reminders (5, 3, or 1 day before). | Optional (only needed if you want reminders) |
 | **Internet access** | Downloads the app, updates articles, plays videos, and opens Help Center websites. | Optional after setup |
 | **Device storage** | Saves your offline profile, cycle history, and preloaded Encyclopedia articles on your phone. | Required so Oky can work offline |
